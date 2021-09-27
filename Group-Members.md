@@ -1,4 +1,4 @@
-**Heather Caswell** | CME
+**Heather Caswell** | CME <br>
 hec626@usask.ca
 
 **Michael Lepage** | EE
