@@ -5,4 +5,4 @@ hec626@usask.ca
 
 **Thej Moher** | EE
 
-**Ryan Thuruthy** | EE
+**Ryan Thuruthy** | EE | Timer God in Training
